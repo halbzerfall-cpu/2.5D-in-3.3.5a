@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: SquidRun3 (очки)
+## Notes: SquidRun 2.5D in Warcraft-style goggles: floor grid, grass, coins/stones/golf. Commands: /sr3
+## Author: local
+## Version: 0.1
+## SavedVariables: SquidRun3DB
+
+Libs\Astrolabe\DongleStub.lua
+Libs\Astrolabe\AstrolabeMapMonitor.lua
+Libs\Astrolabe\Astrolabe.lua
+Core.lua
+UI.lua
