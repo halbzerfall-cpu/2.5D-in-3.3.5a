@@ -1,6 +1,6 @@
 ## Interface: 30300
-## Title: SquidRun3 (очки)
-## Notes: SquidRun 2.5D in Warcraft-style goggles: floor grid, grass, coins/stones/golf. Commands: /sr3
+## Title: SquidRun3 — виртуальное пространство 2.5D
+## Notes: Дополнительное виртуальное пространство в WoW 3.3.5a: очки 2.5D, сетка/трава, монеты/камни/гольф, стены/горы/деревья. Команды: /sr3
 ## Author: local
 ## Version: 0.1
 ## SavedVariables: SquidRun3DB
