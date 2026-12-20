@@ -10,6 +10,16 @@ WoW 3.3.5a.** Аддон строит поверх обычного мира к�
 карта зоны) и отображаются через перспективную проекцию внутри линзы очков. Аддон
 полностью клиентский: сервер о нём не знает, другие игроки его не видят.
 
+## Превью
+
+<table>
+  <tr>
+    <td align="center"><img src="previews/coins.jpg" width="360" alt="Монеты"><br><sub>Монеты и руны</sub></td>
+    <td align="center"><img src="previews/stones.jpg" width="360" alt="Камни"><br><sub>Камень и цель</sub></td>
+    <td align="center"><img src="previews/golf.jpg" width="360" alt="Гольф"><br><sub>Гольф: мяч и лунка</sub></td>
+  </tr>
+</table>
+
 ## Установка
 
 1. Скопируйте папку `SquidRun3` в `World of Warcraft/Interface/AddOns/`.
